@@ -1,0 +1,502 @@
+[
+  {
+    "id": "001",
+    "episodeNumber": 1,
+    "title": "The Future of AI in Startup Innovation",
+    "description": "Join us as we explore how artificial intelligence is revolutionizing startup innovation with Dr. Michael Zhang, former head of AI at Google and current founder of NextGen AI. We discuss the practical applications of machine learning in early-stage companies, common pitfalls to avoid, and predictions for where AI is heading in the next five years. From automating customer service to predictive analytics, discover how startups are leveraging AI to gain competitive advantages.",
+    "summary": "Exploring AI's transformative impact on startup innovation with industry expert Dr. Michael Zhang.",
+    "publishedAt": "2025-12-17T09:00:00Z",
+    "duration": {
+      "seconds": 2340,
+      "formatted": "39:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/001.mp3",
+      "size": 37440000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["AI", "Startups", "Innovation", "Machine Learning"],
+    "featured": true,
+    "seoKeywords": ["artificial intelligence startups", "AI innovation", "machine learning business"],
+    "socialSharing": {
+      "title": "The Future of AI in Startup Innovation - Tech Talk Podcast",
+      "description": "Discover how AI is transforming startup innovation with expert insights from Dr. Michael Zhang.",
+      "image": "/images/episodes/001-social.jpg"
+    }
+  },
+  {
+    "id": "002",
+    "episodeNumber": 2,
+    "title": "Building Resilient Remote Teams",
+    "description": "Remote work is here to stay, but how do successful tech companies build and maintain high-performing distributed teams? We sit down with Jennifer Martinez, VP of Engineering at a unicorn startup, to discuss strategies for hiring, onboarding, and managing remote engineering teams. Learn about the tools, processes, and cultural practices that enable seamless collaboration across time zones and how to maintain team cohesion in a virtual environment.",
+    "summary": "Essential strategies for building and managing successful remote engineering teams in the modern workplace.",
+    "publishedAt": "2025-12-10T09:00:00Z",
+    "duration": {
+      "seconds": 2580,
+      "formatted": "43:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/002.mp3",
+      "size": 41280000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Remote Work", "Team Management", "Engineering", "Productivity"],
+    "featured": false,
+    "seoKeywords": ["remote team management", "distributed engineering teams", "remote work strategies"],
+    "socialSharing": {
+      "title": "Building Resilient Remote Teams - Tech Talk Podcast",
+      "description": "Learn proven strategies for managing high-performing remote engineering teams.",
+      "image": "/images/episodes/002-social.jpg"
+    }
+  },
+  {
+    "id": "003",
+    "episodeNumber": 3,
+    "title": "Scaling Security in Fast-Growing Companies",
+    "description": "Security can't be an afterthought for growing tech companies. In this episode, we explore cybersecurity challenges with Maria Santos, CISO at a rapidly scaling fintech startup. Discover how to build security into your development process from day one, implement zero-trust architectures, and create a security-conscious culture without slowing down innovation. We also cover compliance requirements, incident response planning, and budget considerations for security investments.",
+    "summary": "Essential cybersecurity strategies for fast-growing tech companies navigating security at scale.",
+    "publishedAt": "2025-12-03T09:00:00Z",
+    "duration": {
+      "seconds": 2760,
+      "formatted": "46:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/003.mp3",
+      "size": 44160000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Cybersecurity", "Scaling", "Compliance", "Risk Management"],
+    "featured": false,
+    "seoKeywords": ["startup security", "cybersecurity scaling", "zero trust architecture"],
+    "socialSharing": {
+      "title": "Scaling Security in Fast-Growing Companies - Tech Talk Podcast",
+      "description": "Learn how to build security into your growing tech company without hampering innovation.",
+      "image": "/images/episodes/003-social.jpg"
+    }
+  },
+  {
+    "id": "004",
+    "episodeNumber": 4,
+    "title": "The Rise of No-Code Platforms",
+    "description": "No-code and low-code platforms are democratizing software development, but what does this mean for traditional developers and businesses? We discuss this trend with David Kim, founder of a successful no-code platform that has enabled thousands of entrepreneurs to build applications without writing a single line of code. Explore the capabilities, limitations, and future potential of these platforms, and understand how they're changing the software development landscape.",
+    "summary": "Exploring how no-code platforms are transforming software development and business innovation.",
+    "publishedAt": "2025-11-26T09:00:00Z",
+    "duration": {
+      "seconds": 2220,
+      "formatted": "37:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/004.mp3",
+      "size": 35520000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["No-Code", "Software Development", "Entrepreneurship", "Digital Transformation"],
+    "featured": false,
+    "seoKeywords": ["no-code platforms", "low-code development", "citizen developers"],
+    "socialSharing": {
+      "title": "The Rise of No-Code Platforms - Tech Talk Podcast",
+      "description": "Discover how no-code platforms are democratizing software development.",
+      "image": "/images/episodes/004-social.jpg"
+    }
+  },
+  {
+    "id": "005",
+    "episodeNumber": 5,
+    "title": "Sustainable Tech: Green Computing Initiatives",
+    "description": "Climate change is driving innovation in sustainable technology. Join us as we explore green computing initiatives with Dr. Rachel Green, sustainability director at a major cloud provider. Learn about energy-efficient data centers, carbon-neutral hosting, and how tech companies are reducing their environmental footprint. We discuss practical steps organizations can take to make their technology stack more sustainable while maintaining performance and reliability.",
+    "summary": "Exploring sustainable technology practices and green computing initiatives in the modern tech industry.",
+    "publishedAt": "2025-11-19T09:00:00Z",
+    "duration": {
+      "seconds": 2640,
+      "formatted": "44:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/005.mp3",
+      "size": 42240000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Sustainability", "Green Computing", "Climate Tech", "Data Centers"],
+    "featured": false,
+    "seoKeywords": ["sustainable technology", "green computing", "carbon neutral tech"],
+    "socialSharing": {
+      "title": "Sustainable Tech: Green Computing Initiatives - Tech Talk Podcast",
+      "description": "Learn how tech companies are reducing their environmental footprint through green computing.",
+      "image": "/images/episodes/005-social.jpg"
+    }
+  },
+  {
+    "id": "006",
+    "episodeNumber": 6,
+    "title": "Blockchain Beyond Cryptocurrency",
+    "description": "While cryptocurrency gets most of the attention, blockchain technology has applications far beyond digital currency. We explore these use cases with blockchain architect James Thompson, who has implemented distributed ledger solutions across healthcare, supply chain, and identity management sectors. Discover real-world blockchain implementations that are solving actual business problems and creating value beyond speculative trading.",
+    "summary": "Exploring practical blockchain applications beyond cryptocurrency in healthcare, supply chain, and identity management.",
+    "publishedAt": "2025-11-12T09:00:00Z",
+    "duration": {
+      "seconds": 2460,
+      "formatted": "41:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/006.mp3",
+      "size": 39360000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Blockchain", "Distributed Systems", "Healthcare", "Supply Chain"],
+    "featured": false,
+    "seoKeywords": ["blockchain applications", "distributed ledger technology", "blockchain use cases"],
+    "socialSharing": {
+      "title": "Blockchain Beyond Cryptocurrency - Tech Talk Podcast",
+      "description": "Discover practical blockchain applications solving real business problems.",
+      "image": "/images/episodes/006-social.jpg"
+    }
+  },
+  {
+    "id": "007",
+    "episodeNumber": 7,
+    "title": "The Art of Technical Leadership",
+    "description": "Transitioning from individual contributor to technical leader requires a completely different skill set. In this episode, we dive deep into technical leadership with veteran engineering manager Lisa Park, who has built and scaled multiple engineering organizations. Learn about the challenges of managing technical teams, balancing technical debt with feature development, and creating environments where engineers can do their best work.",
+    "summary": "Essential insights on transitioning from engineer to technical leader and building high-performing teams.",
+    "publishedAt": "2025-11-05T09:00:00Z",
+    "duration": {
+      "seconds": 2820,
+      "formatted": "47:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/007.mp3",
+      "size": 45120000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Leadership", "Engineering Management", "Team Building", "Career Development"],
+    "featured": false,
+    "seoKeywords": ["technical leadership", "engineering management", "tech career growth"],
+    "socialSharing": {
+      "title": "The Art of Technical Leadership - Tech Talk Podcast",
+      "description": "Learn essential technical leadership skills from veteran engineering manager Lisa Park.",
+      "image": "/images/episodes/007-social.jpg"
+    }
+  },
+  {
+    "id": "008",
+    "episodeNumber": 8,
+    "title": "Edge Computing and IoT Revolution",
+    "description": "The Internet of Things is generating massive amounts of data, and edge computing is enabling real-time processing at unprecedented scales. We explore this technological shift with Dr. Ahmed Hassan, IoT architect who has designed systems for smart cities and industrial automation. Learn about the challenges of distributed computing, latency optimization, and the infrastructure required to support billions of connected devices.",
+    "summary": "Exploring edge computing and IoT technologies that are enabling the next generation of connected systems.",
+    "publishedAt": "2025-10-29T09:00:00Z",
+    "duration": {
+      "seconds": 2340,
+      "formatted": "39:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/008.mp3",
+      "size": 37440000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Edge Computing", "IoT", "Distributed Systems", "Smart Cities"],
+    "featured": false,
+    "seoKeywords": ["edge computing", "internet of things", "IoT architecture"],
+    "socialSharing": {
+      "title": "Edge Computing and IoT Revolution - Tech Talk Podcast",
+      "description": "Discover how edge computing is enabling the next generation of IoT systems.",
+      "image": "/images/episodes/008-social.jpg"
+    }
+  },
+  {
+    "id": "009",
+    "episodeNumber": 9,
+    "title": "Venture Capital in the New Economy",
+    "description": "The venture capital landscape has evolved dramatically in recent years. What are investors looking for in 2025? We sit down with venture capitalist and former entrepreneur Tom Wilson to discuss funding trends, valuation methodologies, and what makes a compelling investment proposition. Learn about the due diligence process, common mistakes entrepreneurs make when seeking funding, and how to build investor relationships.",
+    "summary": "Insights into modern venture capital trends, funding strategies, and what investors seek in startups.",
+    "publishedAt": "2025-10-22T09:00:00Z",
+    "duration": {
+      "seconds": 2700,
+      "formatted": "45:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/009.mp3",
+      "size": 43200000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Venture Capital", "Fundraising", "Startups", "Investment"],
+    "featured": false,
+    "seoKeywords": ["venture capital trends", "startup funding", "investment strategies"],
+    "socialSharing": {
+      "title": "Venture Capital in the New Economy - Tech Talk Podcast",
+      "description": "Learn what modern investors look for and how to secure startup funding.",
+      "image": "/images/episodes/009-social.jpg"
+    }
+  },
+  {
+    "id": "010",
+    "episodeNumber": 10,
+    "title": "Quantum Computing: Beyond the Hype",
+    "description": "Quantum computing promises to solve problems that are impossible for classical computers, but when will it become practical? We separate fact from fiction with quantum researcher Dr. Elena Volkov, who explains the current state of quantum technology, its near-term applications, and the timeline for quantum advantage in real-world scenarios. Learn about quantum algorithms, error correction, and which industries will benefit first.",
+    "summary": "A realistic look at quantum computing progress, applications, and timeline for practical implementation.",
+    "publishedAt": "2025-10-15T09:00:00Z",
+    "duration": {
+      "seconds": 2520,
+      "formatted": "42:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/010.mp3",
+      "size": 40320000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Quantum Computing", "Research", "Future Technology", "Computer Science"],
+    "featured": false,
+    "seoKeywords": ["quantum computing", "quantum algorithms", "quantum advantage"],
+    "socialSharing": {
+      "title": "Quantum Computing: Beyond the Hype - Tech Talk Podcast",
+      "description": "Separate fact from fiction in quantum computing with researcher Dr. Elena Volkov.",
+      "image": "/images/episodes/010-social.jpg"
+    }
+  },
+  {
+    "id": "011",
+    "episodeNumber": 11,
+    "title": "Design Systems at Scale",
+    "description": "Building consistent user experiences across multiple products and teams is a significant challenge for growing companies. Design systems provide the solution, but implementing them effectively requires careful planning and execution. We explore this topic with UX architect Nina Patel, who has built design systems for companies ranging from startups to Fortune 500 enterprises. Learn about component libraries, design tokens, and governance models that enable design at scale.",
+    "summary": "Building and implementing design systems that enable consistent user experiences across growing organizations.",
+    "publishedAt": "2025-10-08T09:00:00Z",
+    "duration": {
+      "seconds": 2400,
+      "formatted": "40:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/011.mp3",
+      "size": 38400000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Design Systems", "UX", "Frontend Development", "Product Design"],
+    "featured": false,
+    "seoKeywords": ["design systems", "component libraries", "UX at scale"],
+    "socialSharing": {
+      "title": "Design Systems at Scale - Tech Talk Podcast",
+      "description": "Learn how to build design systems that enable consistent user experiences at scale.",
+      "image": "/images/episodes/011-social.jpg"
+    }
+  },
+  {
+    "id": "012",
+    "episodeNumber": 12,
+    "title": "The Future of Work in Tech",
+    "description": "Technology is reshaping how we work, from AI-assisted development to virtual reality meetings. What will the future of work look like for technologists? We discuss emerging trends with futurist and workplace researcher Dr. Marcus Johnson, covering topics like human-AI collaboration, the gig economy's impact on tech talent, and new models of productivity measurement. Explore how companies are adapting to attract and retain top technical talent.",
+    "summary": "Exploring how technology is reshaping work culture, productivity, and talent management in the tech industry.",
+    "publishedAt": "2025-10-01T09:00:00Z",
+    "duration": {
+      "seconds": 2760,
+      "formatted": "46:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/012.mp3",
+      "size": 44160000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Future of Work", "AI Collaboration", "Tech Talent", "Workplace Innovation"],
+    "featured": false,
+    "seoKeywords": ["future of work", "tech workplace trends", "human AI collaboration"],
+    "socialSharing": {
+      "title": "The Future of Work in Tech - Tech Talk Podcast",
+      "description": "Discover how technology is reshaping work culture and productivity in the tech industry.",
+      "image": "/images/episodes/012-social.jpg"
+    }
+  },
+  {
+    "id": "013",
+    "episodeNumber": 13,
+    "title": "API Economy and Platform Strategy",
+    "description": "APIs have become the backbone of modern software architectures, enabling everything from microservices to third-party integrations. But building a successful API strategy requires more than just technical implementation. We dive into the API economy with platform strategist Kevin O'Brien, exploring API design principles, developer experience, monetization models, and the ecosystem effects that make platforms successful.",
+    "summary": "Understanding API strategy, platform economics, and building developer ecosystems that drive business growth.",
+    "publishedAt": "2025-09-24T09:00:00Z",
+    "duration": {
+      "seconds": 2580,
+      "formatted": "43:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/013.mp3",
+      "size": 41280000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["APIs", "Platform Strategy", "Developer Experience", "Microservices"],
+    "featured": false,
+    "seoKeywords": ["API strategy", "platform economy", "developer ecosystem"],
+    "socialSharing": {
+      "title": "API Economy and Platform Strategy - Tech Talk Podcast",
+      "description": "Learn how to build successful API strategies and developer ecosystems.",
+      "image": "/images/episodes/013-social.jpg"
+    }
+  },
+  {
+    "id": "014",
+    "episodeNumber": 14,
+    "title": "Data Privacy in the Digital Age",
+    "description": "Data privacy regulations like GDPR and CCPA have fundamentally changed how companies handle user data. What does compliance look like in practice, and how can organizations balance personalization with privacy? Privacy engineer Anna Schmidt shares practical insights on privacy-by-design principles, data minimization strategies, and building user trust through transparent data practices.",
+    "summary": "Practical approaches to data privacy, compliance, and building user trust in an increasingly regulated environment.",
+    "publishedAt": "2025-09-17T09:00:00Z",
+    "duration": {
+      "seconds": 2340,
+      "formatted": "39:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/014.mp3",
+      "size": 37440000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Data Privacy", "GDPR", "Compliance", "User Trust"],
+    "featured": false,
+    "seoKeywords": ["data privacy", "GDPR compliance", "privacy by design"],
+    "socialSharing": {
+      "title": "Data Privacy in the Digital Age - Tech Talk Podcast",
+      "description": "Learn practical approaches to data privacy and compliance in modern applications.",
+      "image": "/images/episodes/014-social.jpg"
+    }
+  },
+  {
+    "id": "015",
+    "episodeNumber": 15,
+    "title": "Cloud-Native Architecture Patterns",
+    "description": "Moving to the cloud is more than just lifting and shifting existing applications. True cloud-native architectures leverage distributed systems patterns, containerization, and managed services to achieve scalability and resilience. Cloud architect Rosa Martinez explains key patterns like event-driven architectures, circuit breakers, and observability strategies that enable applications to thrive in cloud environments.",
+    "summary": "Essential cloud-native architecture patterns for building scalable and resilient distributed systems.",
+    "publishedAt": "2025-09-10T09:00:00Z",
+    "duration": {
+      "seconds": 2700,
+      "formatted": "45:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/015.mp3",
+      "size": 43200000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Cloud Architecture", "Microservices", "DevOps", "Distributed Systems"],
+    "featured": false,
+    "seoKeywords": ["cloud native architecture", "microservices patterns", "distributed systems"],
+    "socialSharing": {
+      "title": "Cloud-Native Architecture Patterns - Tech Talk Podcast",
+      "description": "Learn essential patterns for building scalable cloud-native applications.",
+      "image": "/images/episodes/015-social.jpg"
+    }
+  },
+  {
+    "id": "016",
+    "episodeNumber": 16,
+    "title": "Machine Learning Operations (MLOps)",
+    "description": "Deploying machine learning models in production is vastly different from training them in notebooks. MLOps brings engineering discipline to machine learning workflows, covering model versioning, automated testing, continuous deployment, and monitoring. ML engineer Dr. Patricia Lee shares best practices for operationalizing AI systems and maintaining model performance in production environments.",
+    "summary": "Essential MLOps practices for deploying and maintaining machine learning systems in production.",
+    "publishedAt": "2025-09-03T09:00:00Z",
+    "duration": {
+      "seconds": 2460,
+      "formatted": "41:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/016.mp3",
+      "size": 39360000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["MLOps", "Machine Learning", "AI Deployment", "DevOps"],
+    "featured": false,
+    "seoKeywords": ["MLOps", "machine learning operations", "AI deployment"],
+    "socialSharing": {
+      "title": "Machine Learning Operations (MLOps) - Tech Talk Podcast",
+      "description": "Learn best practices for deploying and maintaining ML systems in production.",
+      "image": "/images/episodes/016-social.jpg"
+    }
+  },
+  {
+    "id": "017",
+    "episodeNumber": 17,
+    "title": "Open Source Sustainability",
+    "description": "Open source software powers the majority of modern applications, but maintaining these projects sustainably is a growing challenge. How can we ensure the long-term viability of critical open source infrastructure? We explore this topic with open source maintainer and consultant Jake Miller, discussing funding models, community governance, and the role of corporations in supporting open source ecosystems.",
+    "summary": "Exploring sustainability challenges and solutions for critical open source software projects.",
+    "publishedAt": "2025-08-27T09:00:00Z",
+    "duration": {
+      "seconds": 2220,
+      "formatted": "37:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/017.mp3",
+      "size": 35520000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Open Source", "Sustainability", "Community", "Software Maintenance"],
+    "featured": false,
+    "seoKeywords": ["open source sustainability", "open source funding", "software maintenance"],
+    "socialSharing": {
+      "title": "Open Source Sustainability - Tech Talk Podcast",
+      "description": "Explore solutions for maintaining critical open source software sustainably.",
+      "image": "/images/episodes/017-social.jpg"
+    }
+  },
+  {
+    "id": "018",
+    "episodeNumber": 18,
+    "title": "Accessibility in Digital Products",
+    "description": "Building accessible digital products isn't just about compliance—it's about creating inclusive experiences for all users. Accessibility expert Maya Rodriguez shares practical strategies for designing and developing accessible web applications, mobile apps, and digital services. Learn about automated testing, user research with disabled users, and the business case for prioritizing accessibility in product development.",
+    "summary": "Practical strategies for building accessible digital products that work for all users.",
+    "publishedAt": "2025-08-20T09:00:00Z",
+    "duration": {
+      "seconds": 2640,
+      "formatted": "44:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/018.mp3",
+      "size": 42240000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Accessibility", "Inclusive Design", "Web Development", "User Experience"],
+    "featured": false,
+    "seoKeywords": ["digital accessibility", "inclusive design", "accessibility testing"],
+    "socialSharing": {
+      "title": "Accessibility in Digital Products - Tech Talk Podcast",
+      "description": "Learn practical strategies for building accessible and inclusive digital products.",
+      "image": "/images/episodes/018-social.jpg"
+    }
+  },
+  {
+    "id": "019",
+    "episodeNumber": 19,
+    "title": "DevOps Culture and Automation",
+    "description": "DevOps is fundamentally about culture change, not just tools and automation. How do organizations successfully transform their development and operations practices? DevOps consultant Carlos Mendez shares insights from helping dozens of companies adopt DevOps practices, covering everything from CI/CD pipelines to incident response culture and the metrics that matter for measuring DevOps success.",
+    "summary": "Building DevOps culture and implementing automation practices that accelerate software delivery.",
+    "publishedAt": "2025-08-13T09:00:00Z",
+    "duration": {
+      "seconds": 2820,
+      "formatted": "47:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/019.mp3",
+      "size": 45120000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["DevOps", "Culture Change", "CI/CD", "Automation"],
+    "featured": false,
+    "seoKeywords": ["DevOps culture", "automation", "continuous deployment"],
+    "socialSharing": {
+      "title": "DevOps Culture and Automation - Tech Talk Podcast",
+      "description": "Learn how to build DevOps culture and implement effective automation practices.",
+      "image": "/images/episodes/019-social.jpg"
+    }
+  },
+  {
+    "id": "020",
+    "episodeNumber": 20,
+    "title": "The Next Decade in Technology",
+    "description": "As we look ahead to the future, which emerging technologies will have the biggest impact on business and society? Technology forecaster and former CTO Dr. Robert Kim shares his predictions for the next decade, covering advances in AI, quantum computing, biotechnology, space technology, and their convergence. We discuss which trends are overhyped, which are underestimated, and how organizations can prepare for technological disruption.",
+    "summary": "Predictions and insights about emerging technologies that will shape the next decade of innovation.",
+    "publishedAt": "2025-08-06T09:00:00Z",
+    "duration": {
+      "seconds": 2880,
+      "formatted": "48:00"
+    },
+    "audio": {
+      "url": "/audio/episodes/020.mp3",
+      "size": 46080000,
+      "type": "audio/mpeg"
+    },
+    "topics": ["Future Technology", "Innovation", "AI", "Emerging Tech"],
+    "featured": false,
+    "seoKeywords": ["future technology", "emerging tech trends", "technology predictions"],
+    "socialSharing": {
+      "title": "The Next Decade in Technology - Tech Talk Podcast",
+      "description": "Explore predictions and insights about emerging technologies shaping the future.",
+      "image": "/images/episodes/020-social.jpg"
+    }
+  }
+]

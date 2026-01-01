@@ -1,0 +1,37 @@
+[
+  {
+    "id": "h001",
+    "name": "Alex Rivera",
+    "role": "Host",
+    "bio": "Alex is a seasoned technology entrepreneur and former CTO of three successful startups. With over 15 years of experience in software development and product management, he brings deep insights into the intersection of technology and business. Alex is passionate about helping others navigate the rapidly evolving tech landscape.",
+    "photo": {
+      "url": "/images/hosts/alex-rivera.jpg",
+      "alt": "Alex Rivera - Podcast Host and Technology Entrepreneur"
+    },
+    "social": {
+      "twitter": "@alexrivera_tech",
+      "linkedin": "alexriveratech",
+      "website": "https://alexrivera.dev"
+    },
+    "expertise": ["Software Development", "Startup Strategy", "Product Management", "AI/ML"],
+    "active": true,
+    "joinedAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "h002",
+    "name": "Sarah Chen",
+    "role": "Co-host",
+    "bio": "Sarah is a venture capitalist and technology advisor with a background in computer science from MIT. She has invested in over 50 early-stage technology companies and serves on the boards of several innovative startups. Sarah brings a unique perspective on technology trends and market dynamics.",
+    "photo": {
+      "url": "/images/hosts/sarah-chen.jpg",
+      "alt": "Sarah Chen - Podcast Co-host and Venture Capitalist"
+    },
+    "social": {
+      "twitter": "@sarahchen_vc",
+      "linkedin": "sarahchenvc"
+    },
+    "expertise": ["Venture Capital", "Market Analysis", "Deep Tech", "Fintech"],
+    "active": true,
+    "joinedAt": "2024-03-01T00:00:00Z"
+  }
+]

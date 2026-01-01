@@ -1,0 +1,56 @@
+[
+  {
+    "id": "faq001",
+    "question": "How often do you release new episodes?",
+    "answer": "We release new episodes every Tuesday. Our goal is to provide consistent, high-quality content that keeps you up to date with the latest in technology and innovation.",
+    "category": "General",
+    "order": 1,
+    "tags": ["schedule", "episodes", "frequency"],
+    "updatedAt": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "faq002",
+    "question": "How can I be a guest on the show?",
+    "answer": "We're always looking for interesting guests who are making an impact in technology. Please reach out to us at hello@techtalkpodcast.com with your background, area of expertise, and what topics you'd like to discuss.",
+    "category": "General",
+    "order": 2,
+    "tags": ["guest", "interview", "contact"],
+    "updatedAt": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "faq003",
+    "question": "What topics do you typically cover?",
+    "answer": "We focus on technology trends, startup stories, software development, artificial intelligence, venture capital, and the future of work. Our goal is to provide insights that are valuable for both technical and non-technical audiences.",
+    "category": "Content",
+    "order": 1,
+    "tags": ["topics", "content", "technology"],
+    "updatedAt": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "faq004",
+    "question": "Are transcripts available for episodes?",
+    "answer": "Yes, we provide full transcripts for all episodes to ensure accessibility. Transcripts are usually available within 48 hours of episode release and can be found on each episode's page.",
+    "category": "Technical",
+    "order": 1,
+    "tags": ["transcripts", "accessibility", "text"],
+    "updatedAt": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "faq005",
+    "question": "What audio quality can I expect?",
+    "answer": "All episodes are recorded and mastered in high quality. We use professional equipment and post-processing to ensure clear audio. Episodes are available in 128kbps MP3 format for optimal balance between quality and file size.",
+    "category": "Technical",
+    "order": 2,
+    "tags": ["audio", "quality", "format"],
+    "updatedAt": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "faq006",
+    "question": "How long are typical episodes?",
+    "answer": "Most episodes run between 30-60 minutes, depending on the topic and guest. We aim for substantive conversations while respecting our listeners' time.",
+    "category": "Content",
+    "order": 2,
+    "tags": ["duration", "length", "time"],
+    "updatedAt": "2025-12-01T00:00:00Z"
+  }
+]

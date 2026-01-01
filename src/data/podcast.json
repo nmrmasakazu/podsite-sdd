@@ -1,0 +1,28 @@
+{
+  "id": "tech-talk-podcast",
+  "title": "Tech Talk",
+  "tagline": "Conversations with Technology Leaders",
+  "description": "Weekly conversations with entrepreneurs, engineers, and innovators shaping the future of technology. Join us as we dive deep into the latest trends, breakthrough innovations, and inspiring stories from the world of tech. Whether you're a startup founder, software developer, or simply curious about technology's impact on our world, Tech Talk delivers insights that matter.",
+  "coverArt": {
+    "url": "/images/podcast-cover.jpg",
+    "alt": "Tech Talk Podcast Cover - Modern geometric design with tech icons"
+  },
+  "category": "Technology",
+  "language": "en-US",
+  "website": "https://techtalkpodcast.com",
+  "contact": {
+    "email": "hello@techtalkpodcast.com",
+    "social": {
+      "twitter": "@techtalkpod",
+      "linkedin": "techtalkpodcast"
+    }
+  },
+  "subscription": {
+    "apple": "https://podcasts.apple.com/us/podcast/tech-talk",
+    "spotify": "https://open.spotify.com/show/techtalk",
+    "google": "https://podcasts.google.com/feed/techtalk"
+  },
+  "releaseSchedule": "Weekly on Tuesdays",
+  "createdAt": "2024-01-01T00:00:00Z",
+  "updatedAt": "2026-01-01T00:00:00Z"
+}
